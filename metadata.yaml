@@ -1,0 +1,5 @@
+homepage: "https://iyrexmedia.com/gtm-form-listeners/squarespace-forms/"
+documentation: "https://iyrexmedia.com/squarespace-gtm-tracking/"
+versions:
+  - sha: 97aa0fc1cfe68e49acf1d1d31286226bb00f5f03
+    changeNotes: Initial release. Loads the Squarespace form listener v3.5.1 (success on a confirmed save, failed and abandoned forms, optional Enhanced Conversions data).
